@@ -11,8 +11,11 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Hello
-        run: echo "Hello from self-hosted runner"
+        shell: powershell
+        run: |
+          Write-Host "Hello from self-hosted runner"
 
       - name: Show Date
         shell: powershell
-        run: Get-Date
+        run: |
+          Get-Date
